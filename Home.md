@@ -89,7 +89,6 @@ Los 4 personajes del juego son algunos de estos gladiadores: un robot construido
 La estética refleja esta ambientación mediante el uso de paletas amarillentas y metálicas para el mundo, y música basada en vitoreos y ánimos de los espectadores de los coliseos.
  
 ### Vista general
- 
 
  
 En la imagen se ve a los dos luchadores en el modo de 1v1, cada uno controlado por un jugador; sus habilidades y la vida restante de cada uno. Caja luchador dispone de dos habilidades para el combate, que consigue en una fase previa a este.
@@ -101,63 +100,88 @@ En esta fase ambos jugadores golpean el saco durante un tiempo determinado. Los 
 En la fase de pelea ambos personajes usan las habilidades obtenidas antes y sus movimientos básicos para atacarse, e intentan bloquear o esquivar los ataques del contrincante. Una vez uno haya reducido la salud de su oponente a 0, gana la ronda. Si el número de rondas, ganadas por el jugador que ha conseguido reducir la vida de su oponente a 0, es menor que el número de rondas seleccionadas en el menú de elección de personajes, ambos jugadores entrarán en la fase de entrenamiento en la que ganarán nuevas habilidades para la siguiente ronda. Quien  gane el número de rondas definidas antes de comenzar los combates, gana la partida. Una vez acabada la partida sale un menú final con el ganador de la partida y un botón que nos permite volver al menú principal.
 Durante las fases de entrenamiento y combate los jugadores podrán acceder a un menú de pausa, a través del cual pueden ver sus movimientos, reanudar la partida o volver al menú de inicio.
 
-2.    Menús y modos de juego
+## 2.    Menús y modos de juego
 
 El menú principal consta del título del juego, seguido de cuatro botones: entrar al  modo arcade, hacer un combate 1v1, ir al menú de opciones y salir de juego.
-OPCIONES
+## OPCIONES
 Al pulsar en el botón de opciones, se abre el menú correspondiente en el que se puede seleccionar el nivel de volumen del juego, los controles del mismo, la resolución de la ventana…
 
 Durante el juego, si se pulsa el botón de pausa se para la acción del juego y se abre un menú con un botón de reanudar, uno que abre un menú con los ataques del personaje y uno de salir que te devuelve al menú principal.
 
 
-MODOS
-Arcade: El jugador se enfrenta a luchadores de IA hasta que pierda. Los luchadores IA van volviéndose más difíciles a medida que se avanza. En la fase de entrenamiento de éste, el jugador pega él sólo al saco, obteniendo dos habilidades de nivel medio-alto. En este modo solo hay una fase de entrenamiento al principio..
-1v1: Dos personas luchan una contra la otra en una partida al mejor de las rondas elegidas, con el personaje que haya escogido cada uno, pudiendo escoger ambos el mismo (variando sus colores). Entre cada combate y al principio hay una fase de entrenamiento en la que cada jugador consigue habilidades que puede usar desde ese momento.
-2.1. Configuración
+## MODOS
+### Arcade: 
+El jugador se enfrenta a luchadores de IA hasta que pierda. Los luchadores IA van volviéndose más difíciles a medida que se avanza. En la fase de entrenamiento de éste, el jugador pega él sólo al saco, obteniendo dos habilidades de nivel medio-alto. En este modo solo hay una fase de entrenamiento al principio..
+### 1v1: 
+Dos personas luchan una contra la otra en una partida al mejor de las rondas elegidas, con el personaje que haya escogido cada uno, pudiendo escoger ambos el mismo (variando sus colores). Entre cada combate y al principio hay una fase de entrenamiento en la que cada jugador consigue habilidades que puede usar desde ese momento.
+
+## 2.1. Configuración
 En el menú de configuración el jugador puede cambiar el volumen del juego así como ver y modificar los controles básicos y de las habilidades del juego, movimiento, golpes y pausar. Además, en este menú se puede cambiar la resolución de la ventana de juego.
-2.2. Interfaz y control 
+
+## 2.2. Interfaz y control 
 El juego se puede controlar con teclado y mando, cada uno con sus controles por defecto:
+
 Con mando; el movimiento, saltar y agacharse es con  el joystick izquierdo. Cada uno de los 4 botones corresponderá a un ataque básico (que dependerá del personaje). Las habilidades obtenidas estarán asignadas a los triggers, según el jugador las coloque. El rompeguardia es con el bumper izquierdo y el bloqueo con el derecho. Si se pulsa el botón start, se abre el menú de pausa, desde el que se puede continuar la partida, abandonarla o ver los ataques del personaje del jugador que ha pausado (tan sólo si está en el modo arcade). En el modo entrenamiento, con el D-pad se puede navegar el inventario y con la A (la X en un mando de PlayStation) se coge y suelta una habilidad.
+
 Con teclado el movimiento se hace con las flechas de dirección, los ataques básicos con QWAS, las habilidades en RF (simulando los triggers), el agarre en E y bloqueo en D. El menú de pausa se abre con el botón de escape. En el modo entrenamiento se navega el inventario con las flechas y se seleccionan habilidades con espacio.
+
 En la fase de entrenamiento se muestra el objetivo de la ronda como un texto al principio, y se pone un temporizador en la parte superior. Al terminar, se pasa a un menú en el que hay una columna para cada jugador (a excepción del modo arcade, en el que hay sólo una). En cada columna se muestran las habilidades obtenidas por el entrenamiento, y debajo de éstas la habilidad extra. Tras esto, cada columna se transforma en un inventario formado por los iconos de las habilidades en casillas, en el cual se escogen dos habilidades a equipar.
+
 En la fase de combate se ven a los dos luchadores, su vida restante en la parte superior con una barra y dos iconos por cada personaje que representan las habilidades que llevan equipadas (y si están en cooldown) en la parte inferior.
 
-3.    Jugabilidad
-3.1. Mecánica
+## 3.    Jugabilidad
+## 3.1. Mecánica
 El jugador puede moverse de izquierda a derecha, saltar y agacharse si intenta moverse arriba o abajo respectivamente. Puede usar ataques (puñetazos y patadas) mediante los botones principales, que harán daño a su oponente al conectar contra él. También puede usar las habilidades que consiga en el entrenamiento con los respectivos botones (triggers). Además, tiene a su disposición un rompeguardia y un bloqueo.
-3.2. Dinámica
+## 3.2. Dinámica
 Al principio de cada ronda hay una fase de entrenamiento en la que ambos jugadores golpean un saco de una manera que se les especifica. Al finalizar, el jugador que haya entrenado mejor elige entre dos habilidades de poder aleatorio y el otro consigue una aleatoria. Además, ambos jugadores reciben una habilidad extra de poder dependiente del número de ronda: si están en la ronda 3, su poder será de poder 3. Los porcentajes se ven influenciados por qué personaje va perdiendo en número de rondas: el jugador que va perdiendo tiene mayor probabilidad de mejores habilidades. 
+
 Las habilidades se consiguen de forma acumulativa entre rondas: los jugadores tienen en todo momento disponibles las habilidades que han aprendido durante el combate. Puede haber equipadas 2 habilidades a la vez. Una vez una habilidad ha sido usada tiene un cooldown dependiendo de qué habilidad se trate, durante el cual no puede ser usada.
-El jugador puede bloquear los ataques del otro pulsando el botón respectivo, recibiendo solo una pequeña parte del daño. Sin embargo, si un jugador está bloqueando y el otro usa su rompeguardia, le rompe el bloqueo tras cargar el golpe y le deja abierto a ataques. Se crea una tríada entre los ataques, el bloqueo y el rompeguardia.
+El jugador puede bloquear los ataques del otro pulsando el botón respectivo, recibiendo solo una pequeña parte del daño. 
+
+Sin embargo, si un jugador está bloqueando y el otro usa su rompeguardia, le rompe el bloqueo tras cargar el golpe y le deja abierto a ataques. Se crea una tríada entre los ataques, el bloqueo y el rompeguardia.
 Si el jugador está saltando, los movimientos básicos ejecutados al pulsar los botones principales cambiarán a versiones aéreas. Si el jugador está agachado, su movimiento es más lento, y sus ataques son similares a los normales.
 El jugador tiene una barra de puntos de vida, que al llegar a 0 otorgarán un punto al rival.
-IA
-3.3. Estética
+IA.
+
+## 3.3. Estética
+
 El juego está ambientado en un mundo post-apocalíptico, tras un evento que dejó el mundo desertificado. El método principal de entretenimiento es la pelea de gladiadores. El juego tiene lugar en un coliseo, y el jugador controla a uno de estos gladiadores.
 Los habitantes de este mundo son diversos: desde humanos supervivientes a robots avanzados u oxidados, pasando por mutantes y animales extraños e incluso alienígenas.
-Los colores y diseños reflejan el estado desértico y apocalíptico del mundo, con tonos amarillentos y oscuros.
+Los colores y diseños reflejan el estado desértico y apocalíptico del mundo, con tonos amarillentos y oscuros en un estilo pixel art en referencia a los juegos de lucha de las maquinas arcade.
+
 La música es electrónica, con un ritmo marcado como si se tratara de tambores que incitan al combate del coliseo.
-4.    Contenido
+
+## 4.    Contenido
+
 Un menú principal, con el nombre del juego en grandes letras, con un escenario de lucha de fondo y cuatro botones: Arcade, 1vs1, opciones y salir.
+
 Se necesitan diseños para personajes, incluyendo los sprites de movimiento y golpeo para todos ellos.
 Uno o dos fondos relacionados con la estética del videojuego.
-Un hud en el que se muestre las barras de vida y los puntos de rondas.
+Un HUD en el que se muestre las barras de vida y los puntos de rondas.
+
 También se necesitan sprites para indicar que el jugador ha sido golpeado en forma de estrella y otros para cada habilidad. (Bolas de energía etc).
-4.1.  Escenarios
+
+## 4.1.  Escenarios
 Los escenarios son campos de lucha con diferentes criaturas de este mundo en las gradas en el fondo animando a los luchadores.
 En la fase de entrenamiento los jugadores están en una sala distinta a la de combate. 
-4.2. Música
+
+## 4.2. Música
 Hay un total de 4 canciones que se repiten en bucle dentro de sus áreas, es decir, una para la pantalla de menú y selección de opciones, otra para la pantalla de entrenamiento y otras dos diferentes para el modo de combate.
 Necesitamos también sonidos de golpes diferentes para cuando los luchadores golpean. Por cada personaje tendremos: uno o dos grunts (sonidos de dolor), para cuando el personaje recibe daño, y uno o dos para cuando el personaje ataca. También habrá uno o dos para cuando se conecta un golpe.
 
-4.3.  Historia
+## 4.3.  Historia
 Después de un accidente apocalíptico, la mayoría del mundo está desierta y entre los supervivientes la actividad más atractiva y popular es la pelea de gladiadores, en la que dos contrincantes dispuestos a ser el mejor luchan hasta que uno se proclame vencedor. Sin embargo, siempre hay unos favoritos: los más fuertes, ágiles o perspicaces. Son estos capaces de llenar los estadios hasta arriba: Mk WH00P el robot, Aisha la mutante, Mockingbird el humano y el Sujeto F10R.
-Mk WH00P es un robot creado a partir de maquinaria destruida encontrada mientras se construía un coliseo. Fue programado para entretener a la gente a falta de luchadores de verdad, pero su popularidad y brutal eficacia aseguraron su puesto como un luchador más. 
-Aisha es una mutante perteneciente a una tribu donde adoran al fuego ya que sirve de defensa ante las amenazas del apocalipsis.
-Mockingbird es un humano nacido como hijo de carroñeros y mercaderes. Su falta de medios le ha convertido en alguien sagaz e ingenioso, que siempre tiene una solución para salirse con la suya. Compite en combates para poder conseguir fama y gloria que le aseguren una vida menos dura. 
-El sujeto F10R es el resultado de los desesperados experimentos de un científico para descubrir la clave de la vida eterna, F10R era un humano que se ha fusionado por completo con una planta. Es extremadamente agresiva si se la provoca, y prefiere estar en lugares húmedos y solitarios.
-4.5.  Personajes
-Mk WH00P: Tiene un playstyle lento pero poderoso, con golpes contundentes y de alto empuje. Tiene una vida alta.
+
+* Mk WH00P es un robot creado a partir de maquinaria destruida encontrada mientras se construía un coliseo. Fue programado para entretener a la gente a falta de luchadores de verdad, pero su popularidad y brutal eficacia aseguraron su puesto como un luchador más. 
+
+* Aisha es una mutante perteneciente a una tribu donde adoran al fuego ya que sirve de defensa ante las amenazas del apocalipsis.
+
+* Mockingbird es un humano nacido como hijo de carroñeros y mercaderes. Su falta de medios le ha convertido en alguien sagaz e ingenioso, que siempre tiene una solución para salirse con la suya. Compite en combates para poder conseguir fama y gloria que le aseguren una vida menos dura. 
+
+* El sujeto F10R es el resultado de los desesperados experimentos de un científico para descubrir la clave de la vida eterna, F10R era un humano que se ha fusionado por completo con una planta. Es extremadamente agresiva si se la provoca, y prefiere estar en lugares húmedos y solitarios.
+
+## 4.5.  Personajes
+* Mk WH00P: Tiene un playstyle lento pero poderoso, con golpes contundentes y de alto empuje. Tiene una vida alta.
 Puñetazo normal: Inclina su cuerpo y, utilizando ambos brazos, golpea a aquello que está delante con un daño bajo y empuje medio-alto. (animación como la fusión de Dragon Ball).
 Puñetazo fuerte: Después de una preparación, gira sus brazos para golpear tres veces con daño medio. Si el tercer golpe impacta, el oponente recibe un empuje medio.
 Patada normal: Da una voltereta en el aire golpeando una vez con la pierna al empezar el giro con daño medio y empuje alto.
