@@ -61,53 +61,40 @@ En ambos casos, se toma control de un personaje, que puede hacer uso de una seri
 
 Una vez seleccionados los personajes, comienza una primera fase de entrenamiento, donde ambos deben atacar a un saco colocado entre los dos con sus ataques básicos. Al final de esta fase, el saco otorga habilidades equipables a cada uno de los personajes.
 
-Una vez terminada esta fase, pasa al combate: ambos jugadores se enfrentan haciendo uso de sus ataques básicos y habilidades. Cuando uno consigue reducir la vida del otro a 0, gana la ronda y consigue un punto. En el modo contra otra persona, después de cada ronda hay una fase de entrenamiento en la que pueden conseguir ambos más habilidades. El jugador que llegue antes a los puntos necesarios, es decir, ganar el número de rondas que se haya elegido después de la elección del modo de juego (1, 3 ó 5) gana la partida.
+Una vez terminada esta fase, pasa al combate: ambos jugadores se enfrentan haciendo uso de sus ataques básicos y habilidades. Cuando uno consigue reducir la vida del otro a 0, gana la ronda y consigue un punto. En el modo contra otra persona, después de cada ronda hay una fase de entrenamiento en la que pueden conseguir ambos más habilidades. El jugador que llegue antes a los puntos necesarios, es decir, ganar el número de rondas que se haya elegido después de la elección del modo de juego (1, 3 o 5) gana la partida.
 
-Tabla de contenidos
--Aspectos generales
- 	Relato breve y parcial de una partida típica
--Menús y modos de juegos
-Configuración
- Interfaz y control 
--Jugabilidad
-Mecánica
-Dinámica
- Estética
--Contenido
-Escenarios
-Música
- Historia
-Escenarios
-Personajes
-Habilidades
+### Tabla de contenidos
+Títulos | Apartados
+------------ | -------------
+Aspectos generales | Relato breve y parcial de una partida típica
+ Menús y modos de juego | Configuración, Control
+Jugabilidad | Mecánica, Dinámica, Estética 
+Contenido |Escenarios, Música, Historia, Escenarios, Personajes, Habilidades 
 
-1.  Aspectos generales
-Fighter Traighter se inspira en juegos de lucha arcade, pero moderniza el concepto añadiendo más variedad con técnicas/habilidades que se obtienen en una fase previa a cada ronda de combate donde los jugadores golpean un saco para añadir habilidades nuevas a su arsenal.
+
+## 1.  Aspectos generales
+Fighter Traighter se inspira en los juegos de lucha arcade, pero moderniza el concepto añadiendo más variedad con técnicas/habilidades que se obtienen en una fase previa a cada ronda de combate donde los jugadores golpean un saco para añadir habilidades nuevas a su arsenal.
+
 Las habilidades poseen un cooldown, el cual es distinto para cada una de ellas. El jugador no podrá utilizarlas de nuevo hasta que no haya pasado ese tiempo. 
+
 La experiencia son combates rápidos y dinámicos, muy centrados en la primera fase de obtención de las habilidades que se deseen adquirir para el combate posterior.
+
 El modo arcade solo está disponible en el modo de un jugador, que debe aguantar el máximo número de rondas posibles una vez definidas sus habilidades. La IA se va volviendo más rápida (APM y tiempo de reacción) conforme avanzan las rondas.
+
 Fighter Traighter es un juego destinado tanto al jugador casual, (ya que puede jugar una sola partida) como al jugador hardcore que desee aprender y dominar todas las habilidades y la manera de conseguirlas.
-El juego tiene lugar en un mundo postapocalíptico en el que un desastre ha dejado la superficie de la tierra desertificada. Sin ninguna organización, la gente se ha reunido en 
-.
-campamentos de bandidos, y su mayor entretenimiento son las peleas de gladiadores.
+
+El juego tiene lugar en un mundo post-apocalíptico en el que un desastre ha dejado la superficie de la tierra desertificada. Sin ninguna organización, la gente se ha reunido en campamentos de bandidos, y su mayor entretenimiento son las peleas de gladiadores.
+
 Los 4 personajes del juego son algunos de estos gladiadores: un robot construido para combatir, un superviviente humano buscándose la vida, un mutante capturado y un zombi fruto de experimentos militares.
 La estética refleja esta ambientación mediante el uso de paletas amarillentas y metálicas para el mundo, y música basada en vitoreos y ánimos de los espectadores de los coliseos.
  
-
-
-
-
-
-
-Vista general
+### Vista general
  
  
 En la imagen se ve a los dos luchadores en el modo de 1v1, cada uno controlado por un jugador; sus habilidades y la vida restante de cada uno. Caja luchador dispone de dos habilidades para el combate, que consigue en una fase previa a este.
  
-
-
  
-1.1. Relato breve y parcial de una partida típica
+## 1.1. Relato breve y parcial de una partida típica
 El jugador selecciona un modo: 2 jugadores o arcade. Después, selecciona el número de rondas y su personaje, y empieza la fase de entrenamiento.
 En esta fase ambos jugadores golpean el saco durante un tiempo determinado. Los jugadores seleccionan de su inventario las que prefieran y se las equipan, pasando a la fase de pelea.
 En la fase de pelea ambos personajes usan las habilidades obtenidas antes y sus movimientos básicos para atacarse, e intentan bloquear o esquivar los ataques del contrincante. Una vez uno haya reducido la salud de su oponente a 0, gana la ronda. Si el número de rondas, ganadas por el jugador que ha conseguido reducir la vida de su oponente a 0, es menor que el número de rondas seleccionadas en el menú de elección de personajes, ambos jugadores entrarán en la fase de entrenamiento en la que ganarán nuevas habilidades para la siguiente ronda. Quien  gane el número de rondas definidas antes de comenzar los combates, gana la partida. Una vez acabada la partida sale un menú final con el ganador de la partida y un botón que nos permite volver al menú principal.
