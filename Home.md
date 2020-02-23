@@ -50,7 +50,7 @@ fin de diseño | 05-02-2020
 Fechas de producción: 20-02-20
 Fecha de lanzamiento: x de mayo de 2020
 
-
+![Test](https://github.com/MoruyankiiFighter/FighterTraighter/tree/master/assets/Assets_GDD/MenuMockUp.png)
  
 # Descripción
 ## Juego de acción 2D de lucha. 
