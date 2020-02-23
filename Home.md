@@ -22,6 +22,7 @@ Sitio web
 ### Versión 1.1 - 22 de febrero de 2020
 
 ## Resumen
+
 Resumen | Generos
 ------------ | -------------
 Géneros | Acción, Lucha
@@ -29,32 +30,39 @@ Modos| Singleplayer, Multiplayer local
 Público objetivo| 13 años en adelante.
 Plataformas| PC
 
-Cantidades
-Escenarios | Un par de fondos que podrán tener animación 
-|--|
-Personajes:
- 4 personajes
-Palabras
-Nombres de los personajes
-Hitos:
-Fecha de propuesta del concepto: 29-01-20
-Fechas de pre-producción:
-01-02-2020
-fin de diseño:
-05-02-2020
-Fechas de producción:
-Fecha de lanzamiento:
+
+|Escenarios | Un par de fondos que podrán tener animación|
+|--|--|
+
+
+|Cantidades |4 personajes|
+|--|--|
+
+
+Hitos| Fechas de hitos
+------------ | -------------
+1º hito | 24 de febrero de 2020
+2º hito | x de marzo de 2020
+3º hito | x de mayo de 2020
+Fecha de propuesta del concepto | 29-01-20
+Fechas de pre-producción | 01-02-2020
+fin de diseño | 05-02-2020
+Fechas de producción: 20-02-20
+Fecha de lanzamiento: x de mayo de 2020
 
 
  
-Descripción
-Juego de acción 2D de lucha. El jugador puede elegir uno de los dos modos disponibles: jugar solo contra la I.A., o enfrentarse a otra persona en un 1vs1 local.
+# Descripción
+## Juego de acción 2D de lucha. 
+
+El jugador puede elegir uno de los dos modos disponibles: jugar solo contra la I.A., o enfrentarse a otra persona en un 1vs1 local.
+
 En ambos casos, se toma control de un personaje, que puede hacer uso de una serie de golpes básicos y habilidades al enfrentarse en un combate contra su rival. El combate lo ganará aquel que consiga reducir la vida de su oponente a 0 antes.
+
 Una vez seleccionados los personajes, comienza una primera fase de entrenamiento, donde ambos deben atacar a un saco colocado entre los dos con sus ataques básicos. Al final de esta fase, el saco otorga habilidades equipables a cada uno de los personajes.
+
 Una vez terminada esta fase, pasa al combate: ambos jugadores se enfrentan haciendo uso de sus ataques básicos y habilidades. Cuando uno consigue reducir la vida del otro a 0, gana la ronda y consigue un punto. En el modo contra otra persona, después de cada ronda hay una fase de entrenamiento en la que pueden conseguir ambos más habilidades. El jugador que llegue antes a los puntos necesarios, es decir, ganar el número de rondas que se haya elegido después de la elección del modo de juego (1, 3 ó 5) gana la partida.
-Versiones del documento
-Histórico de versiones y control de cambios
- 1.0 Preproducción 02/02/2020
+
 Tabla de contenidos
 -Aspectos generales
  	Relato breve y parcial de una partida típica
