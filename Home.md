@@ -90,6 +90,7 @@ La estética refleja esta ambientación mediante el uso de paletas amarillentas 
  
 ### Vista general
  
+
  
 En la imagen se ve a los dos luchadores en el modo de 1v1, cada uno controlado por un jugador; sus habilidades y la vida restante de cada uno. Caja luchador dispone de dos habilidades para el combate, que consigue en una fase previa a este.
  
