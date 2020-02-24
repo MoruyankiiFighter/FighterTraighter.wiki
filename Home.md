@@ -1,4 +1,4 @@
-## Fighter Traighter
+# Fighter Traighter
 
 # Documento de diseño de videojuego
 
