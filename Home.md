@@ -106,13 +106,6 @@ Durante las fases de entrenamiento y combate los jugadores podrán acceder a un 
 
 El menú principal consta del título del juego, seguido de cuatro botones: entrar al  modo arcade, hacer un combate 1v1, ir al menú de opciones y salir de juego.
 
-## OPCIONES
-
-Al pulsar en el botón de opciones, se abre el menú correspondiente en el que se puede seleccionar el nivel de volumen del juego, los controles del mismo, la resolución de la ventana…
-
-Durante el juego, si se pulsa el botón de pausa se para la acción del juego y se abre un menú con un botón de reanudar, uno que abre un menú con los ataques del personaje y uno de salir que te devuelve al menú principal.
-
-
 ## Modos de juego
 
 ### Arcade: 
@@ -120,6 +113,13 @@ El jugador se enfrenta a luchadores de IA hasta que pierda. Los luchadores IA va
 
 ### 1v1: 
 Dos personas luchan una contra la otra en una partida al mejor de las rondas elegidas, con el personaje que haya escogido cada uno, pudiendo escoger ambos el mismo (variando sus colores). Entre cada combate y al principio hay una fase de entrenamiento en la que cada jugador consigue habilidades que puede usar desde ese momento.
+
+## Opciones
+
+Al pulsar en el botón de opciones, se abre el menú correspondiente en el que se puede seleccionar el nivel de volumen del juego, los controles del mismo, la resolución de la ventana…
+
+Durante el juego, si se pulsa el botón de pausa se para la acción del juego y se abre un menú con un botón de reanudar, uno que abre un menú con los ataques del personaje y uno de salir que te devuelve al menú principal.
+
 
 ## 2.1. Configuración
 En el menú de configuración el jugador puede cambiar el volumen del juego así como ver y modificar los controles básicos y de las habilidades del juego, movimiento, golpes y pausar. Además, en este menú se puede cambiar la resolución de la ventana de juego.
@@ -136,9 +136,13 @@ En la fase de entrenamiento se muestra el objetivo de la ronda como un texto al 
 En la fase de combate se ven a los dos luchadores, su vida restante en la parte superior con una barra y dos iconos por cada personaje que representan las habilidades que llevan equipadas (y si están en cooldown) en la parte inferior.
 
 ## 3.    Jugabilidad
+
 ## 3.1. Mecánica
+
 El jugador puede moverse de izquierda a derecha, saltar y agacharse si intenta moverse arriba o abajo respectivamente. Puede usar ataques (puñetazos y patadas) mediante los botones principales, que harán daño a su oponente al conectar contra él. También puede usar las habilidades que consiga en el entrenamiento con los respectivos botones (triggers). Además, tiene a su disposición un rompeguardia y un bloqueo.
+
 ## 3.2. Dinámica
+
 Al principio de cada ronda hay una fase de entrenamiento en la que ambos jugadores golpean un saco de una manera que se les especifica. Al finalizar, el jugador que haya entrenado mejor elige entre dos habilidades de poder aleatorio y el otro consigue una aleatoria. Además, ambos jugadores reciben una habilidad extra de poder dependiente del número de ronda: si están en la ronda 3, su poder será de poder 3. Los porcentajes se ven influenciados por qué personaje va perdiendo en número de rondas: el jugador que va perdiendo tiene mayor probabilidad de mejores habilidades. 
 
 Las habilidades se consiguen de forma acumulativa entre rondas: los jugadores tienen en todo momento disponibles las habilidades que han aprendido durante el combate. Puede haber equipadas 2 habilidades a la vez. Una vez una habilidad ha sido usada tiene un cooldown dependiendo de qué habilidad se trate, durante el cual no puede ser usada.
@@ -152,6 +156,7 @@ IA.
 ## 3.3. Estética
 
 El juego está ambientado en un mundo post-apocalíptico, tras un evento que dejó el mundo desertificado. El método principal de entretenimiento es la pelea de gladiadores. El juego tiene lugar en un coliseo, y el jugador controla a uno de estos gladiadores.
+
 Los habitantes de este mundo son diversos: desde humanos supervivientes a robots avanzados u oxidados, pasando por mutantes y animales extraños e incluso alienígenas.
 Los colores y diseños reflejan el estado desértico y apocalíptico del mundo, con tonos amarillentos y oscuros en un estilo pixel art en referencia a los juegos de lucha de las maquinas arcade.
 
