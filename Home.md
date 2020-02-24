@@ -86,32 +86,38 @@ Fighter Traighter es un juego destinado tanto al jugador casual, (ya que puede j
 El juego tiene lugar en un mundo post-apocalíptico en el que un desastre ha dejado la superficie de la tierra desertificada. Sin ninguna organización, la gente se ha reunido en campamentos de bandidos, y su mayor entretenimiento son las peleas de gladiadores.
 
 Los 4 personajes del juego son algunos de estos gladiadores: un robot construido para combatir, un superviviente humano buscándose la vida, un mutante capturado y un zombi fruto de experimentos militares.
+
 La estética refleja esta ambientación mediante el uso de paletas amarillentas y metálicas para el mundo, y música basada en vitoreos y ánimos de los espectadores de los coliseos.
  
 ### Vista general
-
  
 En la imagen se ve a los dos luchadores en el modo de 1v1, cada uno controlado por un jugador; sus habilidades y la vida restante de cada uno. Caja luchador dispone de dos habilidades para el combate, que consigue en una fase previa a este.
- 
- 
+  
 ## 1.1. Relato breve y parcial de una partida típica
+
 El jugador selecciona un modo: 2 jugadores o arcade. Después, selecciona el número de rondas y su personaje, y empieza la fase de entrenamiento.
 En esta fase ambos jugadores golpean el saco durante un tiempo determinado. Los jugadores seleccionan de su inventario las que prefieran y se las equipan, pasando a la fase de pelea.
+
 En la fase de pelea ambos personajes usan las habilidades obtenidas antes y sus movimientos básicos para atacarse, e intentan bloquear o esquivar los ataques del contrincante. Una vez uno haya reducido la salud de su oponente a 0, gana la ronda. Si el número de rondas, ganadas por el jugador que ha conseguido reducir la vida de su oponente a 0, es menor que el número de rondas seleccionadas en el menú de elección de personajes, ambos jugadores entrarán en la fase de entrenamiento en la que ganarán nuevas habilidades para la siguiente ronda. Quien  gane el número de rondas definidas antes de comenzar los combates, gana la partida. Una vez acabada la partida sale un menú final con el ganador de la partida y un botón que nos permite volver al menú principal.
+
 Durante las fases de entrenamiento y combate los jugadores podrán acceder a un menú de pausa, a través del cual pueden ver sus movimientos, reanudar la partida o volver al menú de inicio.
 
 ## 2.    Menús y modos de juego
 
 El menú principal consta del título del juego, seguido de cuatro botones: entrar al  modo arcade, hacer un combate 1v1, ir al menú de opciones y salir de juego.
+
 ## OPCIONES
+
 Al pulsar en el botón de opciones, se abre el menú correspondiente en el que se puede seleccionar el nivel de volumen del juego, los controles del mismo, la resolución de la ventana…
 
 Durante el juego, si se pulsa el botón de pausa se para la acción del juego y se abre un menú con un botón de reanudar, uno que abre un menú con los ataques del personaje y uno de salir que te devuelve al menú principal.
 
 
-## MODOS
+## Modos de juego
+
 ### Arcade: 
-El jugador se enfrenta a luchadores de IA hasta que pierda. Los luchadores IA van volviéndose más difíciles a medida que se avanza. En la fase de entrenamiento de éste, el jugador pega él sólo al saco, obteniendo dos habilidades de nivel medio-alto. En este modo solo hay una fase de entrenamiento al principio..
+El jugador se enfrenta a luchadores de IA hasta que pierda. Los luchadores IA van volviéndose más difíciles a medida que se avanza. En la fase de entrenamiento de éste, el jugador pega él sólo al saco, obteniendo dos habilidades de nivel medio-alto. En este modo solo hay una fase de entrenamiento al principio.
+
 ### 1v1: 
 Dos personas luchan una contra la otra en una partida al mejor de las rondas elegidas, con el personaje que haya escogido cada uno, pudiendo escoger ambos el mismo (variando sus colores). Entre cada combate y al principio hay una fase de entrenamiento en la que cada jugador consigue habilidades que puede usar desde ese momento.
 
