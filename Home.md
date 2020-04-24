@@ -67,7 +67,8 @@ Una vez terminada esta fase, pasa al combate: ambos jugadores se enfrentan hacie
    1. [Relato breve y parcial de una partida típica](#relatobreve)
 2. [Menús y modos de juego](#menusymodos)
    1. [Menús](#menus)
-   2. [Modos](#modos)
+   2. [Interfaz](#interfaz)
+   3. [Modos](#modos)
 3. [Opciones](#opciones)
    1. [Configuración](#configuracion)
    2. [Control](#control)
@@ -128,12 +129,11 @@ Al pulsar en el botón de opciones, se abre el menú correspondiente en el que s
 
 Durante el juego, si se pulsa el botón de pausa se para la acción del juego y se abre un menú con un botón de reanudar, uno que abre un menú con los ataques del personaje y uno de salir que te devuelve al menú principal.
 
+## Interfaz<a name="interfaz></a>
 
+En la fase de entrenamiento se muestra el objetivo de la ronda como un texto al principio, y se pone un temporizador en la parte superior. Al terminar, se pasa a un menú en el que hay una columna para cada jugador (a excepción del modo arcade, en el que hay sólo una). En cada columna se muestran las habilidades obtenidas por el entrenamiento, y debajo de éstas la habilidad extra. Tras esto, cada columna se transforma en un inventario formado por los iconos de las habilidades en casillas, en el cual se escogen dos habilidades a equipar.
 
-
-
-
-PONER IMAGEN, REDISEÑAR MENÚ
+En la fase de combate se ven a los dos luchadores, su vida restante en la parte superior con una barra y dos iconos por cada personaje que representan las habilidades que llevan equipadas (y si están en cooldown) en la parte inferior.
 
 ## Modos de juego<a name="modos"></a>
 
@@ -148,16 +148,12 @@ Dos personas luchan una contra la otra en una partida al mejor de las rondas ele
 ## Configuración<a name="configuracion"></a>
 En el menú de opciones el jugador puede cambiar el volumen del juego así como ver y modificar los controles básicos y de las habilidades del juego, movimiento, golpes y pausar. Además, en este menú se puede cambiar la resolución de la ventana de juego, y cambiar el modo de pantalla completa a ventana.
 
-## Interfaz y control <a name="control"></a>
+## Controles <a name="control"></a>
 El juego se puede controlar con teclado y mando, cada uno con sus controles por defecto:
 
 Con mando; el movimiento, saltar y agacharse es con  el joystick izquierdo. Cada uno de los 4 botones corresponderá a un ataque básico (que dependerá del personaje). Las habilidades obtenidas estarán asignadas a los triggers, según el jugador las coloque. El rompeguardia es con el bumper izquierdo y el bloqueo con el derecho. Si se pulsa el botón start, se abre el menú de pausa, desde el que se puede continuar la partida, abandonarla o ver los ataques del personaje del jugador que ha pausado (tan sólo si está en el modo arcade). En el modo entrenamiento, con el D-pad se puede navegar el inventario y con la A (la X en un mando de PlayStation) se coge y suelta una habilidad.
 
 Con teclado el movimiento se hace con las flechas de dirección, los ataques básicos con QWAS, las habilidades en RF (simulando los triggers), el agarre en E y bloqueo en D. El menú de pausa se abre con el botón de escape. En el modo entrenamiento se navega el inventario con las flechas y se seleccionan habilidades con espacio.
-
-En la fase de entrenamiento se muestra el objetivo de la ronda como un texto al principio, y se pone un temporizador en la parte superior. Al terminar, se pasa a un menú en el que hay una columna para cada jugador (a excepción del modo arcade, en el que hay sólo una). En cada columna se muestran las habilidades obtenidas por el entrenamiento, y debajo de éstas la habilidad extra. Tras esto, cada columna se transforma en un inventario formado por los iconos de las habilidades en casillas, en el cual se escogen dos habilidades a equipar.
-
-En la fase de combate se ven a los dos luchadores, su vida restante en la parte superior con una barra y dos iconos por cada personaje que representan las habilidades que llevan equipadas (y si están en cooldown) en la parte inferior.
 
 # Jugabilidad<a name="jugabilidad"></a>
 
