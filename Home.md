@@ -66,13 +66,13 @@ Una vez terminada esta fase, pasa al combate: ambos jugadores se enfrentan hacie
 ### Tabla de contenidos
 Títulos | Apartados
 ------------ | -------------
-Aspectos generales(#Aspectosgenerales) | Relato breve y parcial de una partida típica
+Aspectos generales(#aspectosgenerales) | Relato breve y parcial de una partida típica
 Menús y modos de juego | Configuración, Control
 Jugabilidad | Mecánica, Dinámica, Estética 
 Contenido |Escenarios, Música, Historia, Escenarios, Personajes, Habilidades 
 
 
-## Aspectos generales
+## Aspectos generales <a name="aspectosgenerales">
 Fighter Traighter se inspira en los juegos de lucha arcade, pero moderniza el concepto añadiendo más variedad con técnicas/habilidades que se obtienen en una fase previa a cada ronda de combate donde los jugadores golpean un saco para añadir habilidades nuevas a su arsenal.
 
 Las habilidades poseen un cooldown, el cual es distinto para cada una de ellas. El jugador no podrá utilizarlas de nuevo hasta que no haya pasado ese tiempo. 
