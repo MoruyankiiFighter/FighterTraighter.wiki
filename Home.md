@@ -64,15 +64,24 @@ Una vez seleccionados los personajes, comienza una primera fase de entrenamiento
 Una vez terminada esta fase, pasa al combate: ambos jugadores se enfrentan haciendo uso de sus ataques básicos y habilidades. Cuando uno consigue reducir la vida del otro a 0, gana la ronda y consigue un punto. En el modo contra otra persona, después de cada ronda hay una fase de entrenamiento en la que pueden conseguir ambos más habilidades. El jugador que llegue antes a los puntos necesarios, es decir, ganar el número de rondas que se haya elegido después de la elección del modo de juego (1, 3 o 5) gana la partida.
 
 ### Tabla de contenidos
-Títulos | Apartados
------------- | -------------
-Aspectos generales(#aspectosgenerales) | Relato breve y parcial de una partida típica
-Menús y modos de juego | Configuración, Control
-Jugabilidad | Mecánica, Dinámica, Estética 
-Contenido |Escenarios, Música, Historia, Escenarios, Personajes, Habilidades 
+1. [Aspectos generales](#aspectosgenerales)
+   1. [Relato breve y parcial de una partida típica](#relatobreve)
+2. [Menús y modos de juego](#menusymodos)
+   1. [Configuración](#configuracion)
+   2. [Control](#control)
+3. [Jugabilidad](#jugabilidad)
+   1. [Mecánica](#mecanica)
+   2. [Dinámica](#dinamica)
+   3. [Estética](#estetica)
+4. [Contenido](#contenido)
+   1. [Escenarios](#escenarios)
+   2. [Música](#musica)
+   3. [Historia](#historia)
+   4. [Personajes](#personajes)
+   5. [Habilidades](#habilidades) 
 
 
-## Aspectos generales <a name="aspectosgenerales">
+## Aspectos generales <a name="aspectosgenerales"></a>
 Fighter Traighter se inspira en los juegos de lucha arcade, pero moderniza el concepto añadiendo más variedad con técnicas/habilidades que se obtienen en una fase previa a cada ronda de combate donde los jugadores golpean un saco para añadir habilidades nuevas a su arsenal.
 
 Las habilidades poseen un cooldown, el cual es distinto para cada una de ellas. El jugador no podrá utilizarlas de nuevo hasta que no haya pasado ese tiempo. 
@@ -93,7 +102,7 @@ La estética refleja esta ambientación mediante el uso de paletas amarillentas 
  
 En la imagen se ve a los dos luchadores en el modo de 1v1, cada uno controlado por un jugador; sus habilidades y la vida restante de cada uno. Caja luchador dispone de dos habilidades para el combate, que consigue en una fase previa a este.
   
-## 1.1. Relato breve y parcial de una partida típica
+## Relato breve y parcial de una partida típica<a name="relatobreve"></a>
 
 El jugador selecciona un modo: 2 jugadores o arcade. Después, selecciona el número de rondas y su personaje, y empieza la fase de entrenamiento.
 En esta fase ambos jugadores golpean el saco durante un tiempo determinado. Los jugadores seleccionan de su inventario las que prefieran y se las equipan, pasando a la fase de pelea.
@@ -102,7 +111,7 @@ En la fase de pelea ambos personajes usan las habilidades obtenidas antes y sus 
 
 Durante las fases de entrenamiento y combate los jugadores podrán acceder a un menú de pausa, a través del cual pueden ver sus movimientos, reanudar la partida o volver al menú de inicio.
 
-## 2.    Menús y modos de juego
+## Menús y modos de juego<a name="menusymodos"></a>
 
 El menú principal consta del título del juego, seguido de cuatro botones: entrar al  modo arcade, hacer un combate 1v1, ir al menú de opciones y salir de juego.
 
@@ -121,10 +130,10 @@ Al pulsar en el botón de opciones, se abre el menú correspondiente en el que s
 Durante el juego, si se pulsa el botón de pausa se para la acción del juego y se abre un menú con un botón de reanudar, uno que abre un menú con los ataques del personaje y uno de salir que te devuelve al menú principal.
 
 
-## 2.1. Configuración
+## Configuración<a name="configuracion"></a>
 En el menú de configuración el jugador puede cambiar el volumen del juego así como ver y modificar los controles básicos y de las habilidades del juego, movimiento, golpes y pausar. Además, en este menú se puede cambiar la resolución de la ventana de juego.
 
-## 2.2. Interfaz y control 
+## Interfaz y control <a name="control"></a>
 El juego se puede controlar con teclado y mando, cada uno con sus controles por defecto:
 
 Con mando; el movimiento, saltar y agacharse es con  el joystick izquierdo. Cada uno de los 4 botones corresponderá a un ataque básico (que dependerá del personaje). Las habilidades obtenidas estarán asignadas a los triggers, según el jugador las coloque. El rompeguardia es con el bumper izquierdo y el bloqueo con el derecho. Si se pulsa el botón start, se abre el menú de pausa, desde el que se puede continuar la partida, abandonarla o ver los ataques del personaje del jugador que ha pausado (tan sólo si está en el modo arcade). En el modo entrenamiento, con el D-pad se puede navegar el inventario y con la A (la X en un mando de PlayStation) se coge y suelta una habilidad.
@@ -135,13 +144,13 @@ En la fase de entrenamiento se muestra el objetivo de la ronda como un texto al 
 
 En la fase de combate se ven a los dos luchadores, su vida restante en la parte superior con una barra y dos iconos por cada personaje que representan las habilidades que llevan equipadas (y si están en cooldown) en la parte inferior.
 
-## 3.    Jugabilidad
+## Jugabilidad<a name="jugabilidad"></a>
 
-## 3.1. Mecánica
+## Mecánica<a name="mecanica"></a>
 
 El jugador puede moverse de izquierda a derecha, saltar y agacharse si intenta moverse arriba o abajo respectivamente. Puede usar ataques (puñetazos y patadas) mediante los botones principales, que harán daño a su oponente al conectar contra él. También puede usar las habilidades que consiga en el entrenamiento con los respectivos botones (triggers). Además, tiene a su disposición un rompeguardia y un bloqueo.
 
-## 3.2. Dinámica
+## Dinámica<a name="dinamica"></a>
 
 Al principio de cada ronda hay una fase de entrenamiento en la que ambos jugadores golpean un saco de una manera que se les especifica. Al finalizar, el jugador que haya entrenado mejor elige entre dos habilidades de poder aleatorio y el otro consigue una aleatoria. Además, ambos jugadores reciben una habilidad extra de poder dependiente del número de ronda: si están en la ronda 3, su poder será de poder 3. Los porcentajes se ven influenciados por qué personaje va perdiendo en número de rondas: el jugador que va perdiendo tiene mayor probabilidad de mejores habilidades. 
 
@@ -153,7 +162,7 @@ Si el jugador está saltando, los movimientos básicos ejecutados al pulsar los 
 El jugador tiene una barra de puntos de vida, que al llegar a 0 otorgarán un punto al rival.
 IA.
 
-## 3.3. Estética
+## Estética<a name="estetica"></a>
 
 El juego está ambientado en un mundo post-apocalíptico, tras un evento que dejó el mundo desertificado. El método principal de entretenimiento es la pelea de gladiadores. El juego tiene lugar en un coliseo, y el jugador controla a uno de estos gladiadores.
 
@@ -162,7 +171,7 @@ Los colores y diseños reflejan el estado desértico y apocalíptico del mundo, 
 
 La música es electrónica, con un ritmo marcado como si se tratara de tambores que incitan al combate del coliseo.
 
-## 4.    Contenido
+## Contenido<a name="contenido"></a>
 
 Un menú principal, con el nombre del juego en grandes letras, con un escenario de lucha de fondo y cuatro botones: Arcade, 1vs1, opciones y salir.
 
@@ -172,15 +181,15 @@ Un HUD en el que se muestre las barras de vida y los puntos de rondas.
 
 También se necesitan sprites para indicar que el jugador ha sido golpeado en forma de estrella y otros para cada habilidad. (Bolas de energía etc).
 
-## 4.1.  Escenarios
+## Escenarios<a name="escenarios"></a>
 Los escenarios son campos de lucha con diferentes criaturas de este mundo en las gradas en el fondo animando a los luchadores.
 En la fase de entrenamiento los jugadores están en una sala distinta a la de combate. 
 
-## 4.2. Música
+## Música<a name="musica"></a>
 Hay un total de 4 canciones que se repiten en bucle dentro de sus áreas, es decir, una para la pantalla de menú y selección de opciones, otra para la pantalla de entrenamiento y otras dos diferentes para el modo de combate.
 Necesitamos también sonidos de golpes diferentes para cuando los luchadores golpean. Por cada personaje tendremos: uno o dos grunts (sonidos de dolor), para cuando el personaje recibe daño, y uno o dos para cuando el personaje ataca. También habrá uno o dos para cuando se conecta un golpe.
 
-## 4.3.  Historia
+## Historia<a name="historia"></a>
 Después de un accidente apocalíptico, la mayoría del mundo está desierta y entre los supervivientes la actividad más atractiva y popular es la pelea de gladiadores, en la que dos contrincantes dispuestos a ser el mejor luchan hasta que uno se proclame vencedor. Sin embargo, siempre hay unos favoritos: los más fuertes, ágiles o perspicaces. Son estos capaces de llenar los estadios hasta arriba: Mk WH00P el robot, Aisha la mutante, Mockingbird el humano y el Sujeto F10R.
 
 * Mk WH00P es un robot creado a partir de maquinaria destruida encontrada mientras se construía un coliseo. Fue programado para entretener a la gente a falta de luchadores de verdad, pero su popularidad y brutal eficacia aseguraron su puesto como un luchador más. 
@@ -191,7 +200,7 @@ Después de un accidente apocalíptico, la mayoría del mundo está desierta y e
 
 * El sujeto F10R es el resultado de los desesperados experimentos de un científico para descubrir la clave de la vida eterna, F10R era un humano que se ha fusionado por completo con una planta. Es extremadamente agresiva si se la provoca, y prefiere estar en lugares húmedos y solitarios.
 
-## 4.5.  Personajes
+## Personajes<a name="personajes"></a>
 ### Mk WH00P
 Tiene un playstyle lento pero poderoso, con golpes contundentes y de alto empuje. Tiene una vida alta.
 * Puñetazo normal: Se agacha ligeramente y tras un corto tiempo da un gancho hacia arriba. Daño y empujes medio, con tiempo de recuperación medio.
@@ -205,7 +214,7 @@ Tiene un playstyle lento pero poderoso, con golpes contundentes y de alto empuje
 * Rompeguardia: Mk alza ambos brazos en ángulo recto, y tras un delay, los cruza, aplastando la guardia del oponente.
 
 ### Aisha
-Tiene un playstale de balanceado (ni muy rápido ni muy lento), con movimientos que brillan sobre todo en el aire. Tiene una vida media.
+Tiene un playstyle balanceado (ni muy rápido ni muy lento), con movimientos que brillan sobre todo en el aire. Tiene una vida media.
 
 * Puñetazo normal: Golpea con su antorcha avivando un poco su llama. Poco daño, y medio rango pero alta velocidad.
 * Puñetazo fuerte: Sopla ligeramente su antorcha abrasando a su oponente haciendo un daño bastante mayor a un rango considerable, con ligero empuje y mucho periodo de recuperación.
@@ -245,7 +254,7 @@ Es capaz de atacar desde muy lejos, evitando que sus oponentes se acerquen, tien
 * Rompeguardia: Hace crecer una flor en sus manos, esta explota en mucho polen, rompiendo la guardia del oponente.
 
  
-## 4.6.  Habilidades
+## Habilidades<a name="habilidades"></a>
 ### NIVEL 5:
 * Megaton Grip: Da un golpe de poco rango, que si impacta aturde al objetivo. Tras un tiempo aturdido en el cual recibe daño, se produce una explosión que daña y empuja al enemigo.
 Estéticamente, sería un puño de electricidad y fuego verdes, que al dar hace que estos aparezcan en el dado (mientras que el que la ha usado esta cerca, como “manteniéndole agarrado”), y tras el daño continuo, hay una llamarada verde con rayos que empuja lejos y daña.
