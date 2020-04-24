@@ -2,8 +2,8 @@
 Documento de diseño de videojuego
 
 ## Moruyankii Fighter
-Autores | correo
------------- | -------------
+Autores | Correo
+| ------------ | :-------------: |
 Sebastián Sánchez-Hombría | sebsan01@ucm.es
 Raúl Blas Ruiz | raulblas@ucm.es
 Daniel Cortijo Gamboa| dcortijo@ucm.es
@@ -22,7 +22,7 @@ Andrés de la Cuesta López | ancues02@ucm.es
 
 ## Resumen
 
-Resumen
+Resumen |
 ------------ | -------------
 Géneros | Acción, Lucha
 Modos| Singleplayer, Multiplayer local
@@ -71,7 +71,7 @@ Una vez terminada esta fase, pasa al combate: ambos jugadores se enfrentan hacie
    3. [Modos](#modos)
 3. [Opciones](#opciones)
    1. [Configuración](#configuracion)
-   2. [Control](#control)
+   2. [Controles](#control)
 4. [Jugabilidad](#jugabilidad)
    1. [Mecánica](#mecanica)
    2. [Dinámica](#dinamica)
