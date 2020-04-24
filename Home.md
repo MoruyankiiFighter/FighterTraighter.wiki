@@ -129,7 +129,7 @@ Al pulsar en el botón de opciones, se abre el menú correspondiente en el que s
 
 Durante el juego, si se pulsa el botón de pausa se para la acción del juego y se abre un menú con un botón de reanudar, uno que abre un menú con los ataques del personaje y uno de salir que te devuelve al menú principal.
 
-## Interfaz<a name="interfaz></a>
+## Interfaz<a name="interfaz"></a>
 
 En la fase de entrenamiento se muestra el objetivo de la ronda como un texto al principio, y se pone un temporizador en la parte superior. Al terminar, se pasa a un menú en el que hay una columna para cada jugador (a excepción del modo arcade, en el que hay sólo una). En cada columna se muestran las habilidades obtenidas por el entrenamiento, y debajo de éstas la habilidad extra. Tras esto, cada columna se transforma en un inventario formado por los iconos de las habilidades en casillas, en el cual se escogen dos habilidades a equipar.
 
