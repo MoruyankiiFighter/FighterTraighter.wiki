@@ -43,16 +43,16 @@ Andrés de la Cuesta López | ancues02@ucm.es
    <td>Plataformas</td>
    <td>PC</td>
   </tr>
+  <tr>
+   <td>Escenarios</td>
+   <td>Un par de fondos con animación</td>
+  </tr>
+  <tr>
+   <td>Cantidades</td>
+   <td>4 personajes</td>
+  </tr>
  </tbody>
 </table>
-
-|Escenarios | Un par de fondos que podrán tener animación|
-|--|--|
-
-
-|Cantidades |4 personajes|
-|--|--|
-
 
 Hitos| Fechas de hitos
 ------------ | -------------
