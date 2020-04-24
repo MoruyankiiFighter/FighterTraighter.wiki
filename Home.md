@@ -22,11 +22,34 @@ Andrés de la Cuesta López | ancues02@ucm.es
 
 ## Resumen
 
+<table>
+ <thead>
+  <th colspan="2">Resumen</th>
+ </thead>
+ <tbody>
+  <tr>
+   <td>Géneros</td>
+   <td>Acción, Lucha</td>
+  </tr>
+  <tr>
+   <td>Modos</td>
+   <td>Singleplayer, Multiplayer local</td>
+  </tr>
+  <tr>
+   <td>Público objetivo</td>
+   <td>13 años en adelante</td>
+  </tr>
+  <tr>
+   <td>Plataformas</td>
+   <td>PC</td>
+  </tr>
+ </tbody>
+</table>
 Resumen | ---
 ------------ | -------------
 Géneros | Acción, Lucha
 Modos| Singleplayer, Multiplayer local
-Público objetivo| 13 años en adelante.
+Público objetivo| 13 años en adelante
 Plataformas| PC
 
 
