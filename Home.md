@@ -23,7 +23,7 @@ Andrés de la Cuesta López | ancues02@ucm.es
 
 ## Resumen
 
-Resumen | Generos
+Resumen | Géneros
 ------------ | -------------
 Géneros | Acción, Lucha
 Modos| Singleplayer, Multiplayer local
@@ -42,7 +42,7 @@ Plataformas| PC
 Hitos| Fechas de hitos
 ------------ | -------------
 1º hito | 24 de febrero de 2020
-2º hito | x de marzo de 2020
+2º hito | 30 de marzo de 2020
 3º hito | x de mayo de 2020
 Fecha de propuesta del concepto | 29-01-20
 Fechas de pre-producción | 01-02-2020
@@ -66,13 +66,13 @@ Una vez terminada esta fase, pasa al combate: ambos jugadores se enfrentan hacie
 ### Tabla de contenidos
 Títulos | Apartados
 ------------ | -------------
-Aspectos generales | Relato breve y parcial de una partida típica
- Menús y modos de juego | Configuración, Control
+Aspectos generales[1] | Relato breve y parcial de una partida típica
+Menús y modos de juego | Configuración, Control
 Jugabilidad | Mecánica, Dinámica, Estética 
 Contenido |Escenarios, Música, Historia, Escenarios, Personajes, Habilidades 
 
 
-## 1.  Aspectos generales
+[1]## 1.  Aspectos generales
 Fighter Traighter se inspira en los juegos de lucha arcade, pero moderniza el concepto añadiendo más variedad con técnicas/habilidades que se obtienen en una fase previa a cada ronda de combate donde los jugadores golpean un saco para añadir habilidades nuevas a su arsenal.
 
 Las habilidades poseen un cooldown, el cual es distinto para cada una de ellas. El jugador no podrá utilizarlas de nuevo hasta que no haya pasado ese tiempo. 
