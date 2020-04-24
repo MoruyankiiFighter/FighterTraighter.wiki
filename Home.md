@@ -45,13 +45,6 @@ Andrés de la Cuesta López | ancues02@ucm.es
   </tr>
  </tbody>
 </table>
-Resumen | ---
------------- | -------------
-Géneros | Acción, Lucha
-Modos| Singleplayer, Multiplayer local
-Público objetivo| 13 años en adelante
-Plataformas| PC
-
 
 |Escenarios | Un par de fondos que podrán tener animación|
 |--|--|
