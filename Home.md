@@ -22,7 +22,7 @@ Andrés de la Cuesta López | ancues02@ucm.es
 
 ## Resumen
 
-Resumen |
+Resumen | ---
 ------------ | -------------
 Géneros | Acción, Lucha
 Modos| Singleplayer, Multiplayer local
