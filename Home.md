@@ -1,8 +1,7 @@
 # Fighter Traighter
+Documento de diseño de videojuego
 
-# Documento de diseño de videojuego
-
-## Moruyankii Fighters
+## Moruyankii Fighter
 Autores | correo
 ------------ | -------------
 Sebastián Sánchez-Hombría | sebsan01@ucm.es
@@ -23,7 +22,7 @@ Andrés de la Cuesta López | ancues02@ucm.es
 
 ## Resumen
 
-Resumen | Géneros
+Resumen
 ------------ | -------------
 Géneros | Acción, Lucha
 Modos| Singleplayer, Multiplayer local
@@ -67,13 +66,16 @@ Una vez terminada esta fase, pasa al combate: ambos jugadores se enfrentan hacie
 1. [Aspectos generales](#aspectosgenerales)
    1. [Relato breve y parcial de una partida típica](#relatobreve)
 2. [Menús y modos de juego](#menusymodos)
+   1. [Menús](#menus)
+   2. [Modos](#modos)
+3. [Opciones](#opciones)
    1. [Configuración](#configuracion)
    2. [Control](#control)
-3. [Jugabilidad](#jugabilidad)
+4. [Jugabilidad](#jugabilidad)
    1. [Mecánica](#mecanica)
    2. [Dinámica](#dinamica)
    3. [Estética](#estetica)
-4. [Contenido](#contenido)
+5. [Contenido](#contenido)
    1. [Escenarios](#escenarios)
    2. [Música](#musica)
    3. [Historia](#historia)
@@ -81,7 +83,7 @@ Una vez terminada esta fase, pasa al combate: ambos jugadores se enfrentan hacie
    5. [Habilidades](#habilidades) 
 
 
-## Aspectos generales <a name="aspectosgenerales"></a>
+# Aspectos generales <a name="aspectosgenerales"></a>
 Fighter Traighter se inspira en los juegos de lucha arcade, pero moderniza el concepto añadiendo más variedad con técnicas/habilidades que se obtienen en una fase previa a cada ronda de combate donde los jugadores golpean un saco para añadir habilidades nuevas a su arsenal.
 
 Las habilidades poseen un cooldown, el cual es distinto para cada una de ellas. El jugador no podrá utilizarlas de nuevo hasta que no haya pasado ese tiempo. 
@@ -111,11 +113,29 @@ En la fase de pelea ambos personajes usan las habilidades obtenidas antes y sus 
 
 Durante las fases de entrenamiento y combate los jugadores podrán acceder a un menú de pausa, a través del cual pueden ver sus movimientos, reanudar la partida o volver al menú de inicio.
 
-## Menús y modos de juego<a name="menusymodos"></a>
+# Menús y modos de juego<a name="menusymodos"></a>
 
+## Menús<a name="menus"></a>
+
+### Menú principal
 El menú principal consta del título del juego, seguido de cuatro botones: entrar al  modo arcade, hacer un combate 1v1, ir al menú de opciones y salir de juego.
 
-## Modos de juego
+### Menú de opciones
+
+Al pulsar en el botón de opciones, se abre el menú correspondiente en el que se pueden cambiar configuraciones relacionadas con el juego.
+
+### Menú de pausa
+
+Durante el juego, si se pulsa el botón de pausa se para la acción del juego y se abre un menú con un botón de reanudar, uno que abre un menú con los ataques del personaje y uno de salir que te devuelve al menú principal.
+
+
+
+
+
+
+PONER IMAGEN, REDISEÑAR MENÚ
+
+## Modos de juego<a name="modos"></a>
 
 ### Arcade: 
 El jugador se enfrenta a luchadores de IA hasta que pierda. Los luchadores IA van volviéndose más difíciles a medida que se avanza. En la fase de entrenamiento de éste, el jugador pega él sólo al saco, obteniendo dos habilidades de nivel medio-alto. En este modo solo hay una fase de entrenamiento al principio.
@@ -123,15 +143,10 @@ El jugador se enfrenta a luchadores de IA hasta que pierda. Los luchadores IA va
 ### 1v1: 
 Dos personas luchan una contra la otra en una partida al mejor de las rondas elegidas, con el personaje que haya escogido cada uno, pudiendo escoger ambos el mismo (variando sus colores). Entre cada combate y al principio hay una fase de entrenamiento en la que cada jugador consigue habilidades que puede usar desde ese momento.
 
-## Opciones
-
-Al pulsar en el botón de opciones, se abre el menú correspondiente en el que se puede seleccionar el nivel de volumen del juego, los controles del mismo, la resolución de la ventana…
-
-Durante el juego, si se pulsa el botón de pausa se para la acción del juego y se abre un menú con un botón de reanudar, uno que abre un menú con los ataques del personaje y uno de salir que te devuelve al menú principal.
-
+# Opciones<a name="opciones"></a>
 
 ## Configuración<a name="configuracion"></a>
-En el menú de configuración el jugador puede cambiar el volumen del juego así como ver y modificar los controles básicos y de las habilidades del juego, movimiento, golpes y pausar. Además, en este menú se puede cambiar la resolución de la ventana de juego.
+En el menú de opciones el jugador puede cambiar el volumen del juego así como ver y modificar los controles básicos y de las habilidades del juego, movimiento, golpes y pausar. Además, en este menú se puede cambiar la resolución de la ventana de juego, y cambiar el modo de pantalla completa a ventana.
 
 ## Interfaz y control <a name="control"></a>
 El juego se puede controlar con teclado y mando, cada uno con sus controles por defecto:
@@ -144,7 +159,7 @@ En la fase de entrenamiento se muestra el objetivo de la ronda como un texto al 
 
 En la fase de combate se ven a los dos luchadores, su vida restante en la parte superior con una barra y dos iconos por cada personaje que representan las habilidades que llevan equipadas (y si están en cooldown) en la parte inferior.
 
-## Jugabilidad<a name="jugabilidad"></a>
+# Jugabilidad<a name="jugabilidad"></a>
 
 ## Mecánica<a name="mecanica"></a>
 
@@ -171,7 +186,7 @@ Los colores y diseños reflejan el estado desértico y apocalíptico del mundo, 
 
 La música es electrónica, con un ritmo marcado como si se tratara de tambores que incitan al combate del coliseo.
 
-## Contenido<a name="contenido"></a>
+# Contenido<a name="contenido"></a>
 
 Un menú principal, con el nombre del juego en grandes letras, con un escenario de lucha de fondo y cuatro botones: Arcade, 1vs1, opciones y salir.
 
@@ -254,13 +269,14 @@ Es capaz de atacar desde muy lejos, evitando que sus oponentes se acerquen, tien
 * Rompeguardia: Hace crecer una flor en sus manos, esta explota en mucho polen, rompiendo la guardia del oponente.
 
  
-## Habilidades<a name="habilidades"></a>
+# Habilidades<a name="habilidades"></a>
 ### NIVEL 5:
 * Megaton Grip: Da un golpe de poco rango, que si impacta aturde al objetivo. Tras un tiempo aturdido en el cual recibe daño, se produce una explosión que daña y empuja al enemigo.
 Estéticamente, sería un puño de electricidad y fuego verdes, que al dar hace que estos aparezcan en el dado (mientras que el que la ha usado esta cerca, como “manteniéndole agarrado”), y tras el daño continuo, hay una llamarada verde con rayos que empuja lejos y daña.
 * Counter: Adopta una postura defensiva y aparece una espada en vertical durante un momento en el cual si es golpeado devuelve un daño fijo. El golpe del counter es un tajo de la espada que impacta contra el suelo y levanta el suelo.
 * Seismic Shock: Hace que tiemble el suelo, y en el fondo se ven rocas volar hacia arriba. Después de un momento caen puños rocosos en la posición del adversario de uno en uno. Entre cada golpe da tiempo a bloquear el siguiente.
 * Bersaken Mode: El personaje comienza a canalizar un puñetazo durante un rato. Durante este tiempo el jugador puede aporrear botones para aumentar su potencia. El puñetazo es muy ancho y ocupa gran parte de la pantalla. El otro jugador puede golpearle pero no se acaba la canalización. El puñetazo no se puede bloquear pero sí saltar para esquivar.
+
 ### NIVEL 4:
 
 * Explosive Willpower: Tras una corta animación, genera una onda de choque con centro en el jugador, que daña y empuja incluso más a quien da.
