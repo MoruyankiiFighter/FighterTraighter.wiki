@@ -4,16 +4,16 @@ Documento de diseño de videojuego
 ## Moruyankii Fighter
 Autores | Correo
 | ------------ | :-------------: |
-Sebastián Sánchez-Hombría | sebsan01@ucm.es
-Raúl Blas Ruiz | raulblas@ucm.es
-Daniel Cortijo Gamboa| dcortijo@ucm.es
-Sergio Alberto Luis Cano|  serluis@ucm.es
-Eloy Moreno Cortijo | eloymore@ucm.es
-Anass Carreau Allagui | anasca01@ucm.es
 Amparo Rubio Bellón | amprubio@ucm.es
-Pablo Rodríguez Bobada García Muñoz | prodra02@ucm.es
-Pedro Pablo Cubells Talavera | pablocub@ucm.es
+Anass Carreau Allagui | anasca01@ucm.es
 Andrés de la Cuesta López | ancues02@ucm.es
+Daniel Cortijo Gamboa| dcortijo@ucm.es
+Eloy Moreno Cortijo | eloymore@ucm.es
+Pedro Pablo Cubells Talavera | pablocub@ucm.es
+Pablo Rodríguez Bobada García Muñoz | prodra02@ucm.es
+Raúl Blas Ruiz | raulblas@ucm.es
+Sebastián Sánchez-Hombría | sebsan01@ucm.es
+Sergio Alberto Luis Cano|  serluis@ucm.es
 
 [Sitio web](https://moruyankiifighter.github.io/FighterTraighter/)
 
