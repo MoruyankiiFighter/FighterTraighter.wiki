@@ -283,23 +283,30 @@ Es capaz de atacar desde muy lejos, evitando que sus oponentes se acerquen, tien
  
 # Habilidades<a name="habilidades"></a>
 ### NIVEL 5:
-* Megaton Grip: Da un golpe de poco rango, que si impacta aturde al objetivo. Tras un tiempo aturdido en el cual recibe daño, se produce una explosión que daña y empuja al enemigo.
-Estéticamente, sería un puño de electricidad y fuego verdes, que al dar hace que estos aparezcan en el dado (mientras que el que la ha usado esta cerca, como “manteniéndole agarrado”), y tras el daño continuo, hay una llamarada verde con rayos que empuja lejos y daña.
+
+* Megaton Grip: Da un golpe de poco rango que deja estático al jugador mientras lo ejecuta y si impacta aturde al objetivo. Tras un tiempo aturdido en el cual recibe daño, se produce una explosión que daña y empuja al enemigo muy lejos.
+Estéticamente, serían varias explosiones de fuego verdes, que al conectar mantienen agarrado al oponente y tras el daño continuo, hay una llamarada verde con rayos que empuja lejos y daña. Daño alto, cooldown alto y rango bajo.
+
 * Counter: Adopta una postura defensiva y aparece una espada en vertical durante un momento en el cual si es golpeado devuelve un daño fijo. El golpe del counter es un tajo de la espada que impacta contra el suelo y levanta el suelo.
+
 * Seismic Shock: Hace que tiemble el suelo, y en el fondo se ven rocas volar hacia arriba. Después de un momento caen puños rocosos en la posición del adversario de uno en uno. Entre cada golpe da tiempo a bloquear el siguiente.
+
 * Bersaken Mode: El personaje comienza a canalizar un puñetazo durante un rato. Durante este tiempo el jugador puede aporrear botones para aumentar su potencia. El puñetazo es muy ancho y ocupa gran parte de la pantalla. El otro jugador puede golpearle pero no se acaba la canalización. El puñetazo no se puede bloquear pero sí saltar para esquivar.
 
 ### NIVEL 4:
 
-* Explosive Willpower: Tras una corta animación, genera una onda de choque con centro en el jugador, que daña y empuja incluso más a quien da.
-Estéticamente, sería una bola de luz pequeña cargándose en el centro del jugador y luego expandiéndose, formando la onda de choque.
+* Explosive Willpower: Lanza unas ondas de choque de aire a ambos lados del jugador. Si impactan en el oponente le causan daño medio-bajo, con empuje altísimo que desplaza al oponente lejos del jugador. Daño medio, cooldown medio-alto, alcance medio.
 
 * Shell Power: Escudo que te defiende de el levantamiento y aturdimiento, tanto de cualquier daño que cause como efecto (aturdimiento, levantamiento, etc). 
 Patadas voladoras: Cooldown de 8 seg. Es como el golpe con dash pero dos veces seguidas (permite combo de dar al botón xa hacer más daño en el segundo golpe, añadiendo daño por valor de golpe y medio extra).
 
-* Nado Kick: Una patada giratoria durante la cual el personaje levita ligeramente y tiene control absoluto de movimiento lateral. Si golpea al rival con la patada, le empuja mucho y le lanza hacia arriba.
+* Nado Kick: Una patada giratoria con explosiones verdes, durante la cual el personaje levita ligeramente y tiene control absoluto de movimiento lateral. Si golpea al rival con la patada, le empuja mucho. Daño muy alto, cooldown alto, alcance muy alto.
+
 * Maniac: Una vez activa, el daño que haces aumenta con golpes consecutivos al adversario. El bonus se reinicia cuando te golpean o se acaba el efecto, lo que causa que la habilidad entre a enfriamiento.
+
 * Bubble Shield: Escudo que protege al jugador de x daño, rompiéndose una vez alcanza ese valor. Cooldown medio/alto.
+
+* Flying Kicks: Lanza dos patadas voladoras, la primera al aire y la segunda al suelo, que provoca un temblor en una zona cercana al aterrizaje del jugador. Se puede elegir la dirección de éstas. Daño alto, alcance muy alto y cooldown alto.
 
 ### NIVEL 3:
 
@@ -307,11 +314,11 @@ Patadas voladoras: Cooldown de 8 seg. Es como el golpe con dash pero dos veces s
 
 * Doping: Aumenta la velocidad de movimiento del personaje durante un tiempo determinado. Esto incluye la velocidad de salto y de caída.
 
-* Mina: Cooldown 5 seg. Si se lanza una segunda la primera desaparece. Lanza un objeto al suelo que explota por tiempo (2 seg) o por contacto con el jugador.
+* Mina: Lanza una mina a una distancia medio-alta, que si impacta al jugador le provoca empuje, daño y noqueo bajos. Después se establece en el suelo como una mina de proximidad medio enterrada que emite una luz de detección. Si el enemigo se acerca a su rango, la mina explota, provocando un empuje medio hacia atrás del oponente y un daño medio-alto. Cooldown medio, alcance alto y daño medio-alto.
 
-* Hooked: Lanza gancho que si impacta con el rival lo atrae hacia él, pensado para hacer combo con golpes difíciles de dar por rango muy corto.
+* HookShoot: Lanza gancho que si impacta con el rival lo atrae hacia él, pensado para hacer combo con golpes difíciles de dar por rango muy corto. Cooldown medio-alto, daño bajo, alcance alto.
 
-* Congelación: Lanza un proyectil lento y bloqueable que si impacta congela al enemigo durante x segundos.
+* Hail Ball: Lanza un proyectil de hielo de velocidad lenta y bloqueable, que si impacta, congela al enemigo durante x segundos, impidiendo toda clase de acción por parte del oponente.
 
 * Wounded Soldier: Una vez activa, el daño que recibe el jugador se guarda. Una vez acabado, el jugador se cura un porcentaje de este daño.
 
@@ -319,29 +326,29 @@ Patadas voladoras: Cooldown de 8 seg. Es como el golpe con dash pero dos veces s
 
 * Knife dance: Lanza 3 sables al cielo a la vez. Tras esto, los sables van cayendo en intervalos de x segundos, cad uno más alejado del lugar de lanzamiento inicial.
 
-* Knock Down: Da un placaje que atraviesa la guardia del enemigo, le empuja hacia atrás y le hace un poco de daño.
+* Knock Down: Da un placaje de aspecto verde que atraviesa la guardia del enemigo, le empuja hacia atrás y le hace algo de daño. Daño medio-alto, cooldown medio, alcance bajo.
 
 ### NIVEL 2:
 * Acid Spit: Lanza una botella de líquido corrosivo verde que hace daño medio si golpea al oponente y cae en parábola. Donde impacta se rompe y genera un charco de ácido que hace daño mínimo e interrumpe a quien está dentro.
 
-* Dash: Dashea hacia delante o detrás con cooldown bajo.
+* Dash: Dashea hacia delante o detrás con cooldown alto. Permite alejarse o acercarse al oponente según la situación.
 
-* Knockback: habilidad que al ser usada mientras estás recibiendo muchos golpes/combos empuja al otro jugador lejos de ti para dar una especie de tregua
+* Knockback: habilidad que al ser usada empuja al otro jugador lejos de ti para dar una especie de tregua. Es una explosión de color verde que abarca la delantera del jugador. Daño bajo, cooldown alto, alcance bajo.
 
 * Sand Attack: levanta arena y se la lanza al rival, bajándole la velocidad unos segundos.
 
-* Vampiric Strike: Da un golpe de poco daño que recupera un porcentaje de la barra de vida al que lo ha usado  si conecta.
-Estéticamente, sería un puño pequeño con pinchos rojo hacia delante, y una luz roja tenue si da para indicar la curación.
+* Vampiric Strike: Da un golpe de poco daño que recupera un porcentaje de la barra de vida al que lo ha usado, si conecta contra el oponente. Estéticamente, una garra roja con vórtice bermejo pequeño con pinchos hacia delante, y una luz roja tenue que aparece para indicar la curación. Daño medio-bajo, cooldown medio-alto y alcance pequeño.
 
-* Laser Lineal: Cooldown de 2 segundos. Raya de color que cruza la pantalla horizontalmente, haciendo poco daño.
+* Laser Lineal: Raya de color rojo que cruza la pantalla horizontalmente, haciendo poco daño. Cooldown medio, alcance medio-alto y daño bajo.
 
 ### NIVEL 1:
-* Shrug Off: Permite anular el daño de un ataque enemigo tras su activación.
-Estéticamente, hay un pequeño patrón de triángulos grisáceos encadenados sobre el jugador que indican protección.
-Proyectil Cutre: Lanza un proyectil hacia delante que hace poco daño. Se puede bloquear e incluso saltar. (velocidad lenta/normal)
-* Reaching Strike: Un puñetazo normal con un rango elevado.
-More Power: Al activarse, potencia el daño del siguiente golpe por un multiplicador específico. Entra en cooldown al ser activado, no al realizar el ataque potenciado. El personaje tiene un aura a su alrededor mientras tiene el golpe potenciado.
-* Chicken Little: Lanza un pollo girando en línea recta al oponente que le empuja al impactar y desaparece.
+* Shrug Off: Permite anular el daño de un ataque enemigo tras su activación. Aparece un icono encima de la cabeza del jugador que lo lanza con forma de persona indiferente.
+
+* Reaching Strike: Aparece un puño gigante en dirección al oponente. Un puñetazo normal con un rango elevado, daño bajo y cooldown medio.
+
+* More Power: Al activarse, potencia el daño del siguiente golpe por un multiplicador específico. Entra en cooldown al ser activado, no al realizar el ataque potenciado. Sale un icono encima del jugador con forma de humano exaltado. Tiene cooldown alto.
+
+* Chicken Little: Lanza un pollo en diagonal descendente que persigue al oponente, que le empuja al impactar, haciendo un daño y sonido ridículos. Tiene cooldown medio-bajo, daño 1, y máximo alcance.
 
 ## Habilidades propuestas/descartadas
 Una habilidad que sea una patada girando (el jugador queda levitando ligeramente en el aire y se puede mover, o se mueve en una dirección constantemente).
