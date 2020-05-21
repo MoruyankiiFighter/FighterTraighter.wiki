@@ -287,32 +287,32 @@ Es capaz de atacar desde muy lejos, evitando que sus oponentes se acerquen, tien
 * Megaton Grip: Da un golpe de poco rango que deja estático al jugador mientras lo ejecuta y si impacta aturde al objetivo. Tras un tiempo aturdido en el cual recibe daño, se produce una explosión que daña y empuja al enemigo muy lejos.
 Estéticamente, serían varias explosiones de fuego verdes, que al conectar mantienen agarrado al oponente y tras el daño continuo, hay una llamarada verde con rayos que empuja lejos y daña. Daño alto, cooldown alto y rango bajo.
 
-* Counter: Adopta una postura defensiva y aparece una espada en vertical durante un momento en el cual si es golpeado devuelve un daño fijo. El golpe del counter es un tajo de la espada que impacta contra el suelo y levanta el suelo.
+* (SIN IMPLEMENTAR) Counter: Adopta una postura defensiva y aparece una espada en vertical durante un momento en el cual si es golpeado devuelve un daño fijo. El golpe del counter es un tajo de la espada que impacta contra el suelo y levanta el suelo.
 
-* Seismic Shock: Hace que tiemble el suelo, y en el fondo se ven rocas volar hacia arriba. Después de un momento caen puños rocosos en la posición del adversario de uno en uno. Entre cada golpe da tiempo a bloquear el siguiente.
+* Seismic Shock: Hace que tiemble el suelo, si ese primer golpe conecta con el oponente lo aturde y en el fondo se ven rocas volar hacia arriba. Después de un momento, caen rocas en la posición del adversario de uno en uno. Entre cada golpe da tiempo a bloquear el siguiente. Rango medio, alcance máximo y cooldown alto.
 
-* Bersaken Mode: El personaje comienza a canalizar un puñetazo durante un rato. Durante este tiempo el jugador puede aporrear botones para aumentar su potencia. El puñetazo es muy ancho y ocupa gran parte de la pantalla. El otro jugador puede golpearle pero no se acaba la canalización. El puñetazo no se puede bloquear pero sí saltar para esquivar.
+* (SIN IMPLEMENTAR) Bersaken Mode: El personaje comienza a canalizar un puñetazo durante un rato. Durante este tiempo el jugador puede aporrear botones para aumentar su potencia. El puñetazo es muy ancho y ocupa gran parte de la pantalla. El otro jugador puede golpearle pero no se acaba la canalización. El puñetazo no se puede bloquear pero sí saltar para esquivar.
 
 ### NIVEL 4:
 
 * Explosive Willpower: Lanza unas ondas de choque de aire a ambos lados del jugador. Si impactan en el oponente le causan daño medio-bajo, con empuje altísimo que desplaza al oponente lejos del jugador. Daño medio, cooldown medio-alto, alcance medio.
 
-* Shell Power: Escudo que te defiende de el levantamiento y aturdimiento, tanto de cualquier daño que cause como efecto (aturdimiento, levantamiento, etc). 
+* (SIN IMPLEMENTAR) Shell Power: Escudo que te defiende de el levantamiento y aturdimiento, tanto de cualquier daño que cause como efecto (aturdimiento, levantamiento, etc). 
 Patadas voladoras: Cooldown de 8 seg. Es como el golpe con dash pero dos veces seguidas (permite combo de dar al botón xa hacer más daño en el segundo golpe, añadiendo daño por valor de golpe y medio extra).
 
 * Nado Kick: Una patada giratoria con explosiones verdes, durante la cual el personaje levita ligeramente y tiene control absoluto de movimiento lateral. Si golpea al rival con la patada, le empuja mucho. Daño muy alto, cooldown alto, alcance muy alto.
 
-* Maniac: Una vez activa, el daño que haces aumenta con golpes consecutivos al adversario. El bonus se reinicia cuando te golpean o se acaba el efecto, lo que causa que la habilidad entre a enfriamiento.
+* (SIN IMPLEMENTAR) Maniac: Una vez activa, el daño que haces aumenta con golpes consecutivos al adversario. El bonus se reinicia cuando te golpean o se acaba el efecto, lo que causa que la habilidad entre a enfriamiento.
 
-* Bubble Shield: Escudo que protege al jugador de x daño, rompiéndose una vez alcanza ese valor. Cooldown medio/alto.
+* (SIN IMPLEMENTAR) Bubble Shield: Escudo que protege al jugador de x daño, rompiéndose una vez alcanza ese valor. Cooldown medio/alto.
 
 * Flying Kicks: Lanza dos patadas voladoras, la primera al aire y la segunda al suelo, que provoca un temblor en una zona cercana al aterrizaje del jugador. Se puede elegir la dirección de éstas. Daño alto, alcance muy alto y cooldown alto.
 
 ### NIVEL 3:
 
-* Random Rage: Se ejecuta una habilidad random. Tiene un cooldown medio.
+* (SIN IMPLEMENTAR) Random Rage: Se ejecuta una habilidad random. Tiene un cooldown medio.
 
-* Doping: Aumenta la velocidad de movimiento del personaje durante un tiempo determinado. Esto incluye la velocidad de salto y de caída.
+* (SIN IMPLEMENTAR) Doping: Aumenta la velocidad de movimiento del personaje durante un tiempo determinado. Esto incluye la velocidad de salto y de caída.
 
 * Mina: Lanza una mina a una distancia medio-alta, que si impacta al jugador le provoca empuje, daño y noqueo bajos. Después se establece en el suelo como una mina de proximidad medio enterrada que emite una luz de detección. Si el enemigo se acerca a su rango, la mina explota, provocando un empuje medio hacia atrás del oponente y un daño medio-alto. Cooldown medio, alcance alto y daño medio-alto.
 
@@ -320,11 +320,11 @@ Patadas voladoras: Cooldown de 8 seg. Es como el golpe con dash pero dos veces s
 
 * Hail Ball: Lanza un proyectil de hielo de velocidad lenta y bloqueable, que si impacta, congela al enemigo durante x segundos, impidiendo toda clase de acción por parte del oponente.
 
-* Wounded Soldier: Una vez activa, el daño que recibe el jugador se guarda. Una vez acabado, el jugador se cura un porcentaje de este daño.
+* (SIN IMPLEMENTAR) Wounded Soldier: Una vez activa, el daño que recibe el jugador se guarda. Una vez acabado, el jugador se cura un porcentaje de este daño.
 
 * Toxic Syrup : Lanza una poción como proyectil, que deja una nube de veneno. Esta nube envenena al jugador enemigo y le baja la defensa temporalmente.
 
-* Knife dance: Lanza 3 sables al cielo a la vez. Tras esto, los sables van cayendo en intervalos de x segundos, cad uno más alejado del lugar de lanzamiento inicial.
+* (SIN IMPLEMENTAR) Knife dance: Lanza 3 sables al cielo a la vez. Tras esto, los sables van cayendo en intervalos de x segundos, cad uno más alejado del lugar de lanzamiento inicial.
 
 * Knock Down: Da un placaje de aspecto verde que atraviesa la guardia del enemigo, le empuja hacia atrás y le hace algo de daño. Daño medio-alto, cooldown medio, alcance bajo.
 
@@ -335,7 +335,7 @@ Patadas voladoras: Cooldown de 8 seg. Es como el golpe con dash pero dos veces s
 
 * Knockback: habilidad que al ser usada empuja al otro jugador lejos de ti para dar una especie de tregua. Es una explosión de color verde que abarca la delantera del jugador. Daño bajo, cooldown alto, alcance bajo.
 
-* Sand Attack: levanta arena y se la lanza al rival, bajándole la velocidad unos segundos.
+* (SIN IMPLEMENTAR) Sand Attack: levanta arena y se la lanza al rival, bajándole la velocidad unos segundos.
 
 * Vampiric Strike: Da un golpe de poco daño que recupera un porcentaje de la barra de vida al que lo ha usado, si conecta contra el oponente. Estéticamente, una garra roja con vórtice bermejo pequeño con pinchos hacia delante, y una luz roja tenue que aparece para indicar la curación. Daño medio-bajo, cooldown medio-alto y alcance pequeño.
 
