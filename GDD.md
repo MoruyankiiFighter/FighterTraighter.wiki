@@ -230,14 +230,14 @@ Después de un accidente apocalíptico, la mayoría del mundo está desierta y e
 ## Personajes<a name="personajes"></a>
 ### Mk WH00P
 Tiene un playstyle lento pero poderoso, con golpes contundentes y de alto empuje. Tiene una vida alta.
-* Puñetazo normal: Se agacha ligeramente y tras un corto tiempo da un gancho hacia arriba. Daño y empujes medio, con tiempo de recuperación medio.
-* Puñetazo fuerte: Junta ambas manos en un puño, que alza y golpea en horizontal. Daño alto, empuje alto hacia delante y ligeramente hacia el suelo pero con recuperación alta.
-* Patada normal: Da dos rodillazos enfrente suya. Ambos golpes tienen daño medio, y el último lanza una distancia media-corta. Velocidad media y periodo de recuperación medio-bajo.
-* Patada fuerte: Pisa el suelo con una fuerza descomunal, alcanzando incluso a los que están un poco alejados de él. Daño bestial, pero lento y con poco rango; sin embargo, si alguien está en el suelo a cierta distancia, recibirá un poquito de daño y empuje cuando se realice el pisotón. Si impacta a alguien directamente, le tumba contra el suelo en vez de empujarlo.
-* (Aire) Puñetazo normal: Mk hace girar su torso, golpeando dos veces (una por cada brazo). Ambos golpes tienen daño medio-bajo y velocidad media, teniendo el último empuje medio-bajo. Dura más de lo habitual.
+* Puñetazo normal: Se agacha ligeramente y tras un muy corto tiempo da un gancho hacia arriba. Daño y empujes medio, con tiempo de recuperación medio.
+* Puñetazo fuerte: Junta ambas manos en un puño, golpeando en horizontal. Daño alto, poco alcance, poco empuje hacia delante y ligeramente hacia el suelo pero con recuperación media.
+* Patada normal: Roza una de sus extremidades inferiores contra el suelo provocando una lluvia de chispas hacia el oponente. Tiene recuperación media, alcance medio-largo y daño medio.
+* Patada fuerte: Pisa el suelo con una fuerza descomunal, alcanzando incluso a los que están un poco alejados de él. Daño bestial, pero lento y con poco rango; sin embargo, si alguien está en el suelo a cierta distancia, recibirá un poquito de daño y empuje cuando se realice el pisotón. Si impacta a alguien directamente, el empuje es algo mayor.
+* (Aire) Puñetazo normal: Mk hace girar su torso, golpeando dos veces (una por cada brazo). Ambos golpes tienen daño medio-bajo y velocidad alta, teniendo el último golpe empuje medio-bajo. Dura más de lo habitual.
 * (Aire) Puñetazo fuerte: Mk junta ambas manos en un puño y golpea hacia abajo. Velocidad baja, con empuje hacia abajo en diagonal enorme y daño alto. Alto período de recuperación.
-* (Aire) Patada normal: Mk da dos patadas hacia abajo en diagonal, con empuje medio-bajo, daño medio-bajo y velocidad media-baja.
-* (Aire) Patada fuerte: Mk pone las piernas delante suya, teniendo empuje y alcance medios, daño medio-alto y velocidad media-baja. Dura más de lo habitual (dropkick).
+* (Aire) Patada normal: Mk da dos patadas hacia abajo en diagonal, con empuje medio-bajo, daño medio-bajo y velocidad media-baja. La primera impactará cerca del torso o cuello del oponente y la segunda está dirigida a las piernas.
+* (Aire) Patada fuerte: Mk transforma sus extremidades en ruedas de oruga y ataca delante suya, teniendo empuje y alcance medios, daño medio-alto y velocidad baja. Dura más de lo habitual (dropkick).
 * Rompeguardia: Mk alza ambos brazos en ángulo recto, y tras un delay, los cruza, aplastando la guardia del oponente.
 
 ### Aisha
@@ -271,14 +271,14 @@ Sus ataques son rápidos pero de poco daño, promoviendo un playstyle de hacer c
 ### Sujeto F10R
 Es capaz de atacar desde muy lejos, evitando que sus oponentes se acerquen, tiene el rol de zoner. Tiene una vida media-baja.
 * Puño normal: F10R adelanta la cabeza y muerde rápidamente. Poco daño, empuje y alcance, pero gran velocidad.
-* Puño fuerte: F10R extiende una zarza desde su brazo, haciendo daño y moderado a un rango considerable, a coste de poco * empuje y un gran periodo de recuperación.
-* Patada normal: F10R extiende grandes espinas nudosas de sus rodillas, con daño y empuje buenos, pero con poco rango y velocidad media.
+* Puño fuerte: F10R extiende una zarza desde su brazo, haciendo daño y moderado a una rango considerable, con poco empuje y un periodo de recuperación medio.
+* Patada normal: F10R extiende grandes espinas nudosas de sus piernas, mientras se arraiga ligeramente para estabilizarse, con daño y empuje buenos, pero con poco rango y velocidad media.
 * Patada fuerte: F10R extiende raíces al suelo, que salen a cierta distancia suya haciendo daño y empuje vertical elevado, pero siendo lento y a una distancia fija.
-* (Aire) Puño normal: F10R expulsa esporas a su alrededor, haciendo daño en un área. Daño bajo, poco rango pero alcance de 360 grados con empuje considerable y velocidad media-rápida.
-* (Aire) Puño fuerte: F10R crea una raíz que va en diagonal hacia abajo y hacia delante suya. Mucho rango y daño medio, pero empuje mínimo y bastante tiempo de recuperación.
-* (Aire) Patada normal: F10R extiende espinas debajo suya, haciendo poco daño y empuje a quien impacte. Tiene velocidad y duración media, pero también empuja hacia arriba a F10R, dándole más tiempo para reposicionarse en el aire.
-* (Aire) Patada fuerte: F10R ata raíces en forma de nudo debajo suya, haciendo mucho daño a los que impacte. Dura mucho y es lento.
-* Rompeguardia: Hace crecer una flor en sus manos, esta explota en mucho polen, rompiendo la guardia del oponente.
+* (Aire) Puño normal: F10R expulsa esporas a su alrededor, haciendo daño en un área amplia. Daño bajo, rango medio, alcance de 360 grados con empuje considerable y velocidad media-rápida.
+* (Aire) Puño fuerte: F10R crea una raíz que va en diagonal hacia abajo y hacia delante suya. Mucho alcance y daño medio, pero empuje mínimo y bastante tiempo de recuperación.
+* (Aire) Patada normal: F10R extiende espinas debajo suya, haciendo poco daño y empuje a quien impacte. Tiene velocidad y duración media, un alcance muy pobre, pero también empuja hacia arriba a F10R, dándole más tiempo para reposicionarse en el aire.
+* (Aire) Patada fuerte: F10R ata raíces en forma de nudo debajo suya, haciendo mucho daño a los que impacte. Larga duración, alcance medio-alto, daño medio-alto y recuperación media.
+* Rompeguardia: Hace crecer una flor en sus manos, esta explota en mucho polen, rompiendo la guardia del oponente, largo alcance.
 
  
 # Habilidades<a name="habilidades"></a>
@@ -322,8 +322,7 @@ Patadas voladoras: Cooldown de 8 seg. Es como el golpe con dash pero dos veces s
 * Knock Down: Da un placaje que atraviesa la guardia del enemigo, le empuja hacia atrás y le hace un poco de daño.
 
 ### NIVEL 2:
-* Acid Spit: Escupe un proyectil que hace poco daño y cae en parábola. Donde cae genera un charco de ácido que hace daño mínimo e interrumpe a quien está dentro.
-Estéticamente sería una gota verdosa que sale de la parte superior del jugador, y genera un charco verdoso en el suelo.
+* Acid Spit: Lanza una botella de líquido corrosivo verde que hace daño medio si golpea al oponente y cae en parábola. Donde impacta se rompe y genera un charco de ácido que hace daño mínimo e interrumpe a quien está dentro.
 
 * Dash: Dashea hacia delante o detrás con cooldown bajo.
 
