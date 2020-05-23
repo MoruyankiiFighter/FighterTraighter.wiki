@@ -74,10 +74,9 @@ El jugador puede elegir uno de los dos modos disponibles: jugar solo contra la I
 
 En ambos casos, se toma control de un personaje, que puede hacer uso de una serie de golpes básicos y habilidades al enfrentarse en un combate contra su rival. El combate lo ganará aquel que consiga reducir la vida de su oponente a 0 antes.
 
-Una vez seleccionados los personajes, comienza una primera fase de entrenamiento, donde ambos deben atacar a un saco colocado entre los dos con sus ataques básicos. Al final de esta fase, el saco otorga habilidades equipables a cada uno de los personajes.
+Una vez seleccionados los personajes, comienza una primera fase de entrenamiento, donde ambos tendrán un breve periodo de tiempo en el cual deberán golpear a un saco colocado entre ellos con sus ataques básicos de la manera indicada en pantalla. Al final de esta fase, el saco otorga habilidades equipables a cada uno de los personajes en función de su actuación relativo al objetivo especificado.
 
-Una vez terminada esta fase, pasa al combate: ambos jugadores se enfrentan haciendo uso de sus ataques básicos y habilidades. Cuando uno consigue reducir la vida del otro a 0, gana la ronda y consigue un punto. En el modo contra otra persona, después de cada ronda hay una fase de entrenamiento en la que pueden conseguir ambos más habilidades. El jugador que llegue antes a los puntos necesarios, es decir, ganar el número de rondas que se haya elegido después de la elección del modo de juego (1, 3 o 5) gana la partida.
-
+Una vez terminada esta fase, se pasa al combate: ambos jugadores se enfrentan haciendo uso de sus ataques básicos y habilidades. Cuando uno consigue reducir la vida del otro a 0, gana la ronda y consigue un punto. En el modo contra otra persona, después de cada ronda hay una nueva fase de entrenamiento en la que pueden conseguir ambos más habilidades. El jugador que logre salir victorioso a un mejor de 3 rondas se considerará el ganador.
 ### Tabla de contenidos
 1. [Aspectos generales](#aspectosgenerales)
    1. [Relato breve y parcial de una partida típica](#relatobreve)
@@ -101,11 +100,11 @@ Una vez terminada esta fase, pasa al combate: ambos jugadores se enfrentan hacie
 
 
 # Aspectos generales <a name="aspectosgenerales"></a>
-Fighter Traighter se inspira en los juegos de lucha arcade, pero moderniza el concepto añadiendo más variedad con técnicas/habilidades que se obtienen en una fase previa a cada ronda de combate donde los jugadores golpean un saco para añadir habilidades nuevas a su arsenal.
+Fighter Traighter se inspira en los juegos de lucha arcade, pero moderniza el concepto añadiendo más variedad con técnicas/habilidades que se obtienen en una fase previa a cada ronda de combate (la fase de entrenamiento), donde los jugadores golpean un saco de distintas maneras para añadir habilidades nuevas a su arsenal.
 
-Las habilidades poseen un cooldown, el cual es distinto para cada una de ellas. El jugador no podrá utilizarlas de nuevo hasta que no haya pasado ese tiempo. 
+Cada habilidad posee un cooldown específico en función de su poder. El jugador no podrá hacer uso de una habilidad hasta que concluya su tiempo de refresco.
 
-La experiencia son combates rápidos y dinámicos, muy centrados en la primera fase de obtención de las habilidades que se deseen adquirir para el combate posterior.
+El jugador experimentará combates rápidos y dinámicos centrados en la victoria durante las fases de entrenamiento para conseguir mayor control sobre sus opciones en la fase de combate que le prosiga.************************************************************************************************
 
 El modo arcade solo está disponible en el modo de un jugador, que debe aguantar el máximo número de rondas posibles una vez definidas sus habilidades. La IA se va volviendo más rápida (APM y tiempo de reacción) conforme avanzan las rondas.
 
