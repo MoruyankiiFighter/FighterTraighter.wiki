@@ -49,7 +49,7 @@ Sergio Alberto Luis Cano|  serluis@ucm.es
   </tr>
   <tr>
    <td>Cantidades</td>
-   <td>4 personajes</td>
+   <td>3 personajes, 17 habilidades</td>
   </tr>
  </tbody>
 </table>
