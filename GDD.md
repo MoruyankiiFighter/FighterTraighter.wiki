@@ -370,14 +370,6 @@ Daño: 1 /
 Cooldown: 9 / 
 Alcance: alto
 
-## Habilidades propuestas/descartadas
-Una habilidad que sea una patada girando (el jugador queda levitando ligeramente en el aire y se puede mover, o se mueve en una dirección constantemente).
-Habilidad de puño o patada nivel 1: Cuando se pulsa el botón asignado el jugador es desplazado en la dirección del oponente, a ras de suelo, lanzando un puñetazo o patada. Permite dar un golpe a una distancia mayor de lo normal o ser usada para reducir distancias.
-Habilidad de lanzar una onda de energía hacia delante. 
-Habilidad que hace que el personaje tenga super-armor (los golpes de su oponente no le cancelan los suyos). 
-Habilidad que hace que el personaje sea inmune a los rompeguardias, stuneando a su oponente durante un rato. 
-Habilidad que activa es combate rítmico: Si el jugador presiona el botón de ataque justo cuando conecta su ataque con el contrincante, es más potente y le permite atacar más rápido. Con cada golpe, el “ritmo” se vuelve más difícil de seguir (dejando menor margen de tiempo para encadenar acciones correctamente).
-
 ## Referencias
 * Saga de Videojuegos Tekken
 * Saga de Videojuegos Street Fighter
