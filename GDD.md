@@ -58,7 +58,7 @@ Hitos| Fechas de hitos
 ------------ | -------------
 1º hito | 24 de febrero de 2020
 2º hito | 30 de marzo de 2020
-3º hito | x de mayo de 2020
+3º hito | 27 de mayo de 2020
 Fecha de propuesta del concepto | 29-01-20
 Fechas de pre-producción | 01-02-2020
 fin de diseño | 05-02-2020
