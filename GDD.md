@@ -63,7 +63,7 @@ Fecha de propuesta del concepto | 29-01-20
 Fechas de pre-producción | 01-02-2020
 fin de diseño | 05-02-2020
 Fechas de producción | 20-02-20
-Fecha de lanzamiento | 27 de mayo de 2020
+Fecha de lanzamiento | 27-05-2020
 
 
 
